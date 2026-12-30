@@ -110,6 +110,7 @@ namespace MoreStags {
             InteropTag tag = obj.GetOrAddTag<InteropTag>();
             tag.Message = "RandoSupplementalMetadata";
             tag.Properties["ModSource"] = MoreStags.instance.Name;
+            tag.Properties["PoolGroup"] = "Stags";
             return tag;
         }
 
